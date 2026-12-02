@@ -1,0 +1,64 @@
+/* ================================================
+   SAMPLE STYLE FILE FOR AN R MARKDOWN PAGE
+   Change the colors and sizes as you like.
+   ================================================ */
+
+/* ----- Whole page ----- */
+body {
+  font-family: Arial, sans-serif;   /* font for all text */
+  font-size: 16px;                  /* size of normal text */
+  color: #333333;                   /* dark grey text */
+  line-height: 1.6;                 /* space between lines */
+}
+
+/* ----- Page title (from title: in the header) ----- */
+h1.title {
+  background-color: #1f4e79;        /* dark blue shade */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* ----- Main headings (#) ----- */
+h1 {
+  background-color: steelblue;      /* blue shade */
+  color: white;                     /* white text */
+  font-size: 28px;
+  padding: 10px;
+  border-radius: 6px;               /* rounded corners */
+}
+
+/* ----- Section headings (##) ----- */
+h2 {
+  color: steelblue;
+  font-size: 22px;
+  text-decoration: underline;       /* underline */
+}
+
+/* ----- Small headings (###) ----- */
+h3 {
+  color: #555555;
+  font-size: 18px;
+}
+
+/* ----- Note box: use <div class="note"> ... </div> ----- */
+.note {
+  background-color: #eaf2f8;        /* light blue box */
+  border-left: 5px solid steelblue; /* blue line on the left */
+  padding: 10px;
+  font-style: italic;
+}
+
+/* ----- Image captions / sources ----- */
+.caption {
+  text-align: center;
+  font-size: 13px;
+  color: grey;
+}
+
+/* Bigger + bold text: use class="big" */
+.big {
+  font-size: 20px;
+  font-weight: bold;
+}
